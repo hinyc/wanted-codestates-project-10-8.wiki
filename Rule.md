@@ -12,20 +12,21 @@
 [Action] #[이슈번호] [task title] + [optional message]
 `[Feat] #5321 로그인 기능구현`
 ---
+
 # Git 규칙
-feature 브랜치(branch)에서 작업
-develop에서 브랜치 생성
-develop과 master에 직접 푸시 X / 풀 리퀘스트 O
-Pull Request 생성 전 리베이스하는 동안 잠재적인 충돌 제거
-병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
-feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
-.gitignore 사용
-develop과 master 브랜치 보호
-전체 파일을 add 하지 않는다. ex) git add . -> X
+
+- feature 브랜치(branch)에서 작업
+- dev에서 브랜치 생성
+- main에 직접 푸시 X / 풀 리퀘스트 O
+- 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
+- feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request 
+- // 모두다시 Pull 받아서 버전 통일 
+- .gitignore 사용
+- dev과 main 브랜치 보호
+- 전체 파일을 add 하지 않는다. ex) git add . -> X
 
 ---
 # PR 규칙
-
 새로운 모듈 설치시 PR message에 반드시 기재
 PR 올리기전에 branch 반드시 확인
 PR 올릴 경우 팀원들에게 공유
